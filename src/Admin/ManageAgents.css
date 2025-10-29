@@ -1,0 +1,73 @@
+.manage-agents {
+
+    border: 1px solid black;
+    width: 100vw;
+
+      display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+.agents-searchbox {
+
+    /* border: 1px solid black; */
+    width: 50%;
+    margin: 10px;
+
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+}
+.new-agent {
+
+    /* border: 1px solid black; */
+    width: 80%;
+    margin: 10px;
+     display: flex;
+     flex-direction:column;
+     justify-content: space-around;
+     align-items: center;
+}
+.agents-main {
+
+    /* width: 80%; */
+    margin: 10px;
+    /* border: 1px solid saddlebrown; */
+     box-shadow: rgba(0, 0, 0, 0.16) 0px 1px 4px; 
+     border-radius: 5px;
+
+}
+.agents-main-line {
+
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+}
+.agents-main-line .head-sell {
+
+   width: 150px;
+   font-size: 20px;
+   font-weight: 600;
+   padding: 10px;
+    border-left: 1px solid black;
+    border-bottom: 1px solid rgb(203, 203, 203);
+    text-align: center;
+    align-items: center;
+    display: flex;
+    justify-content: center;
+}
+.agents-main-line .main-sell {
+
+   width: 150px;
+    font-size: 18px;
+    padding: 10px;
+    /* border: 1px solid black; */
+    text-align: center;
+    align-items: center;
+    display: flex;
+    justify-content: center;
+}
+.none {
+
+    display: none;
+}

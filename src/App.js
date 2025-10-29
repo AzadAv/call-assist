@@ -1,23 +1,50 @@
-import logo from './logo.svg';
-import './App.css';
-
+import logo from "./logo.svg";
+import "./App.css";
+import {
+  BrowserRouter as Router,
+  Route,
+  Routes,
+  Redirect,
+} from "react-router-dom";
+import React, { Fragment, Suspense, useContext, useState } from "react";
+import Login from "./Login/Login";
+import Main from "./Main/Main";
+import Projects from "./Projects/Projects";
+import Admin from "./Admin/Admin";
+import ManageProjects from "./Admin/ManageProjects";
+import Questions from "./Admin/Questions";
+import SuperAdmin from "./Admin/SuperAdmin";
+import ManageAgents from "./Admin/ManageAgents";
 function App() {
+  const [project, projectHandler] = useState("");
+  const [agent, agentHandler] = useState();
+
+  // console.log("Project " + project);
   return (
     <div className="App">
-      <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.js</code> and save to reload.
-        </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
-      </header>
+      <Router>
+        {/* <Layout> */}
+        <Suspense fallback={<div>Loading...</div>}>
+          <Routes>
+            <Route path="/" element={<Login setAgent={agentHandler}/>} />
+            <Route path="/main" element={<Main project={project} agentName={ agent}/>}  />
+            <Route
+              path="/projects"
+              element={<Projects  chooseProject={projectHandler}/>}
+              
+            />
+            <Route path="/admin" element={<Admin />} />
+            <Route path="/manage-projects" element={<ManageProjects />} />
+            <Route path="/questions" element={<Questions />} />
+            <Route path="/settings" element={<SuperAdmin />} />
+            <Route path="/manage-agents" element={<ManageAgents />} />
+          </Routes>
+        </Suspense>
+        {/* </Layout> */}
+      </Router>
+      {/* <div style={{width:'100%',border:'1px solid black'}}>
+        <p>EazyDevOps@2025</p>
+      </div> */}
     </div>
   );
 }

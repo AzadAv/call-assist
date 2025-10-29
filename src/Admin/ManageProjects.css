@@ -1,0 +1,261 @@
+.manage-projects {
+
+    /* border: 1px solid black; */
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+.new-project {
+
+    /* border: 1px solid springgreen; */
+    box-shadow: rgba(0, 0, 0, 0.16) 0px 1px 4px;
+    width: 60%;
+    /* height: 450px; */
+    margin: 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-between;
+}
+.new-project-second {
+
+    /* border: 1px solid black; */
+    margin: 7px;
+    padding: 7px;
+    height: 300px;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+    align-items: center;
+
+}
+.textfield-input {
+
+    width: 400px;
+    padding: 15px;
+}
+.new-project .agents-box {
+
+    /* border: 1px solid black; */
+    width: 90%;
+}
+.all-projects {
+    box-shadow: rgba(0, 0, 0, 0.16) 0px 1px 4px;
+}
+.projects-box {
+
+    /* border: 1px solid blue; */
+    margin-top: 10px;
+    width: 100%;
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+        box-shadow: rgba(0, 0, 0, 0.16) 0px 1px 4px; 
+    /* padding-right: 40%; */
+}
+.projects-box-head {
+
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+  /* border: 1px solid violet; */
+    width: 100%;
+    border-bottom:1px solid rgb(203, 203, 203) ;
+    font-size: 19px;
+    font-weight: 600;
+}
+.projects-box-main { 
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+  /* border: 1px solid violet; */
+  box-shadow: rgba(0, 0, 0, 0.16) 0px 1px 4px; 
+    width: 400px;
+    min-height: 600px;
+    margin: 10px;
+    font-size: 17px;
+    font-weight: 500;
+
+}
+
+
+.projects-box-head span {
+
+    
+    /* background-color: azure; */
+    /* min-width: 100px; */
+    /* width: 200px; */
+       /* cursor: pointer; */
+    /* */
+    width: 100%;
+    height: 50px;
+    align-items: center;
+    text-align: center;
+    display: flex;
+    justify-content: center;
+}
+.projects-box-main span {
+
+    /* border: 1px solid violet; */
+    /* min-width: 100px; */
+    /* width: 200px; */
+       /* cursor: pointer; */
+    /* */
+    /* border-bottom: 1px solid rgb(205, 205, 205); */
+    width: 100%;
+    height: 50px;
+    align-items: center;
+    text-align: center;
+    display: flex;
+    justify-content: center;
+}
+
+.add-assistant {
+
+    border: 1px solid black;
+    width: 100vw;
+    /* height: 100vh; */
+
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+    align-items: center;
+}
+.input-box {
+
+    /* border: 1px solid black; */
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+    align-items: center;
+    /* box-shadow: rgba(0, 0, 0, 0.16) 0px 1px 4px; */
+    margin: 5px;
+    padding: 20px;
+    border: 1px solid rgb(176, 176, 176);
+     border-radius: 7px;
+    /* width: 60vw; */
+
+}
+
+.input-box input {
+
+    width: 200px;
+    height: 30px;
+    font-size: 17px;
+    /* margin: 5px; */
+    border-radius: 5px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+.input-box label {
+
+    margin: 5px;
+    font-weight: 500;
+}
+.input-box textarea {
+
+    min-height: 250px;
+    min-width: 500px;
+     margin: 5px;
+    resize: none;
+}
+
+.edit-button {
+
+    border: 1px solid black;
+    cursor: pointer;
+}
+
+.project-edit-box {
+    position: fixed;
+    left: 0;
+    top: 0;
+    border: 1px solid black;
+    width: 100vw;
+    height: 100vh;
+    
+    background: rgba(6, 6, 6, 0.20);
+    z-index: 1;
+    overflow-y: scroll;
+
+   display: flex;
+   justify-content: center;
+   align-items: center;
+}
+.project-edit-box-second {
+
+    width: 90%;
+    height: 90%;
+    border: 1px solid black;
+    border-radius: 15px;
+    background-color: white;
+     display: flex;
+    flex-direction: column;
+    flex-wrap: wrap;
+    justify-content: space-around;
+    align-items: center;
+
+}
+.project-edit-box-center {
+
+   width: 100%;
+   height: 80%;
+   /* border: 1px solid saddlebrown; */
+
+   display: flex;
+   flex-direction: row;
+
+}
+.cntiner {
+
+    width: 50%;
+    height: 100%;
+    /* border: 1px solid black; */
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+}
+.close-btn-box {
+
+    /* border: 1px solid black; */
+    width: 100%;
+    margin: 10px;
+}
+
+.existing-files {
+
+    /* border: 1px solid black; */
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-between;
+    box-shadow: rgba(0, 0, 0, 0.16) 0px 1px 4px;
+    width: 500px;
+    /* height: 500px; */
+    padding: 5px;
+
+}
+
+.new-files {
+
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+    align-items: center;
+     box-shadow: rgba(0, 0, 0, 0.16) 0px 1px 4px;
+    width: 500px;
+    height: 500px;
+}
+
+.none {
+    display: none;
+}

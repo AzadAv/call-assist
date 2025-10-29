@@ -1,14 +1,24 @@
+// Polyfills for IE11
+import "core-js/stable";
+import 'react-app-polyfill/ie11';   // includes many necessary polyfills
+import 'react-app-polyfill/stable'; // stable language polyfills
+import 'regenerator-runtime/runtime'; // for generators/async if needed
+import 'whatwg-fetch'; // fetch() polyfill (if you use fetch)
+
+
 import React from 'react';
 import ReactDOM from 'react-dom/client';
 import './index.css';
 import App from './App';
 import reportWebVitals from './reportWebVitals';
 
+import { CookiesProvider } from 'react-cookie';
 const root = ReactDOM.createRoot(document.getElementById('root'));
 root.render(
   <React.StrictMode>
-    <App />
-  </React.StrictMode>
+    <CookiesProvider><App /></CookiesProvider>
+    
+   </React.StrictMode>
 );
 
 // If you want to start measuring performance in your app, pass a function

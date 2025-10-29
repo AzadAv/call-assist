@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "416562719850",
+    "firebase_url": "https://mylogin-58764-default-rtdb.firebaseio.com",
+    "project_id": "mylogin-58764",
+    "storage_bucket": "mylogin-58764.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:416562719850:android:1ecb348bd37c2b342cae13",
+        "android_client_info": {
+          "package_name": "com.example.mylogin"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCy5T7pLKjO-8hDzlEdtQWpd10dpbXwqUY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

@@ -1,0 +1,76 @@
+.main {
+
+    /* border: 1px solid black; */
+    width: 100vw;
+    height: 100vh;
+
+    display: flex;
+    flex-direction: row-reverse;
+    overflow: hidden;
+
+}
+.main .prompt {
+    /* border: 1px solid black; */
+    height: 100%;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    /* justify-content: space-between; */
+}
+
+.main .prompt .head {
+
+    border-bottom:1px solid rgb(202, 202, 202);
+    width: 100%;
+    padding: 5px;
+    /* margin: 5px; */
+    /* height: 80px; */
+    /* padding-left: 13px; */
+    /* padding-right: 13px; */
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.prompt .head .user {
+
+    /* border: 1px solid black; */
+    margin: 15px;
+    font-size: 18px;
+    font-weight: 500;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+}
+.prompt .head .user .profile-pic {
+
+    /* border: 1px solid black; */
+    box-shadow: rgba(0, 0, 0, 0.16) 0px 1px 4px;
+    width: 35px;
+    height: 35px;
+    border-radius: 50%;
+    margin: 6px;
+    cursor: pointer;
+}
+.prompt .head .logo {
+
+    width: 100px;
+}
+.prompt .head #btn {
+
+    margin: 6px;
+}
+.main-buttons-box {
+
+    /* border: 1px solid black; */
+    margin: 5px;
+    width: 50%;
+
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    align-items: center;
+}
+

@@ -1,0 +1,10 @@
+.super-settings {
+
+    border: 1px solid black;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+    align-items: center;
+    width: 80vw;
+    /* height: 40vh; */
+}

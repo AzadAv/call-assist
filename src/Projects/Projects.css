@@ -1,0 +1,89 @@
+.projects {
+
+    /* border: 1px solid black; */
+    width: 100vw;
+    /* height: 100vh; */
+
+    display: flex;
+    flex-direction: column;
+    /* justify-content: center; */
+    align-items: center;
+
+}
+.projects-header {
+
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    align-items: center;
+    /* border: 1px solid black; */
+    border-bottom: 1px solid rgb(202, 202, 202);
+    width: 100%;
+}
+.img {
+
+    width: 40px;
+    height: 40px;
+    margin: 3px;
+    border-radius: 50%;
+}
+
+.projects-container {
+
+    /* border: 1px solid black; */
+    width: 80%;
+    height: 60vh;
+
+
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    align-items: center;
+}
+.project-box {
+
+    /* border: 1px solid black; */
+    box-shadow: rgba(0, 0, 0, 0.16) 0px 1px 4px;
+    min-width: 350px;
+    /* height: 350px; */
+    margin: 8px;
+    padding: 15px;
+    border-radius: 10px;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-between;
+}
+.project-box-logo {
+
+    /* border: 1px solid black; */
+    width: 200px;
+    border-radius: 7px;
+    box-shadow: rgba(0, 0, 0, 0.16) 0px 1px 4px;
+
+}
+
+.project-box .line {
+
+    /* border: 1px solid black; */
+    width: 100%;
+    margin: 5px;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    /* align-items: start; */
+}
+.project-box .line p {
+
+    font-size: 16px;
+    font-weight: 600;
+    margin: 8px;
+    color: rgb(142, 142, 142);
+}
+.project-box .line span {
+
+ margin: 8px;
+font-size: 17px;
+}
