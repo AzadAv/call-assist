@@ -57,6 +57,7 @@ function Prompt(props) {
   const [projects, projectsHandler] = useState([]);
   const [foundAnswerSwitcher, foundAnswerHandler] = useState();
   const [foundAnswerUsed, foundAnswerUsedHandler] = useState();
+   const [threadId, setThreadId] = useState(null);
 
   const [askedFirst, setAskedFirst] = useState(false);
 
@@ -73,6 +74,7 @@ function Prompt(props) {
   const agentsCollection = collection(db, "agents");
   const projectsCollection = collection(db, "projects");
   const settingsCollection = collection(db, "settings");
+  
   const fetchQuestions = async () => {
     const snapshot = await getDocs(questionsCollection);
     setQuestions(snapshot.docs.map((doc) => ({ ...doc.data(), id: doc.id })));
@@ -140,14 +142,21 @@ function Prompt(props) {
 
     try {
       // 1. Create a thread
+        let currentThreadId = threadId;
+
+    // ✅ Create thread only once
+    if (!currentThreadId) {
       const threadRes = await fetch("https://api.openai.com/v1/threads", {
         method: "POST",
         headers,
       });
       const thread = await threadRes.json();
+      currentThreadId = thread.id;
+      setThreadId(thread.id);
+    }
 
       // 2. Add a message to the thread
-      await fetch(`https://api.openai.com/v1/threads/${thread.id}/messages`, {
+      await fetch(`https://api.openai.com/v1/threads/${currentThreadId}/messages`, {
         method: "POST",
         headers,
         body: JSON.stringify({
@@ -158,7 +167,7 @@ function Prompt(props) {
 
       // 3. Run the assistant
       const runRes = await fetch(
-        `https://api.openai.com/v1/threads/${thread.id}/runs`,
+        `https://api.openai.com/v1/threads/${currentThreadId}/runs`,
         {
           method: "POST",
           headers,
@@ -175,7 +184,7 @@ function Prompt(props) {
       while (!completed) {
         await new Promise((r) => setTimeout(r, 2000));
         runStatus = await fetch(
-          `https://api.openai.com/v1/threads/${thread.id}/runs/${run.id}`,
+          `https://api.openai.com/v1/threads/${currentThreadId}/runs/${run.id}`,
           { headers }
         ).then((res) => res.json());
 
@@ -184,7 +193,7 @@ function Prompt(props) {
 
       // 5. Fetch messages
       const messagesRes = await fetch(
-        `https://api.openai.com/v1/threads/${thread.id}/messages`,
+        `https://api.openai.com/v1/threads/${currentThreadId}/messages`,
         { headers }
       );
       const messagesData = await messagesRes.json();
@@ -420,10 +429,9 @@ function Prompt(props) {
           alignItems: "center",
         }}
       >
-        <div 
+        <div className="responses-after"
         // className={askedFirst ? "responses-after" : "responses-before"}
-        className="responses-after"
-        >
+>
           {responses.map((r, i) => (
               <div key={i} className="middle-div">
                 <div
@@ -509,8 +517,7 @@ function Prompt(props) {
           // className={
           //   askedFirst ? "questions-box-after" : "questions-box-before"
           // }
-          className="questions-box-after"
-        >
+          className="questions-box-after" >
           <div className="main-boxx">
             <div
               style={{

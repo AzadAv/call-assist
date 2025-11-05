@@ -90,13 +90,22 @@ function Projects(props) {
                 לניהול פרויקטים
               </Button>
             </Link>
+           
           </div>
         ) : ("")}
         {/* <img src={Logo} className="img" /> */}
-        <h3>ברוך הבא, {cookies.user}!</h3>
+        
         <Link to={"/"}>
           <Button variant="outlined" color="error" onClick={Logout}>
             יציאה
+          </Button>
+        </Link>
+        <h3>ברוך הבא, {cookies.user}!</h3>
+         <Link to={"/simulation"}>
+          <Button variant="contained" color="secondary" onClick={
+            ()=>{setCookie("assistantId", "asst_BvojmdwXFpY8xi2zWbkdQSX2", { path: "/" });}
+          }>
+            סימולציות
           </Button>
         </Link>
       </div>

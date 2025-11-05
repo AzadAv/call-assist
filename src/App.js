@@ -15,6 +15,7 @@ import ManageProjects from "./Admin/ManageProjects";
 import Questions from "./Admin/Questions";
 import SuperAdmin from "./Admin/SuperAdmin";
 import ManageAgents from "./Admin/ManageAgents";
+import Simulation from "./Simulation/Simulation";
 function App() {
   const [project, projectHandler] = useState("");
   const [agent, agentHandler] = useState();
@@ -38,6 +39,7 @@ function App() {
             <Route path="/questions" element={<Questions />} />
             <Route path="/settings" element={<SuperAdmin />} />
             <Route path="/manage-agents" element={<ManageAgents />} />
+            <Route path="/simulation" element={<Simulation />}/>
           </Routes>
         </Suspense>
         {/* </Layout> */}

@@ -73,6 +73,7 @@ function Main(props) {
                 onClick={() => {
                   setCookie("user", "", { path: "/" });
                   setCookie("status", "", { path: "/" });
+                  setCookie("assistantId", "", { path: "/" });
                 }}
               >
                 יציאה מהמערכת
