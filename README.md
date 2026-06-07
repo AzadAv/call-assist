@@ -1,70 +1,117 @@
-# Getting Started with Create React App
+# CallAssist
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+## Overview
 
-## Available Scripts
+**CallAssist** is an AI-powered knowledge management and support assistant platform designed to help customer service representatives quickly access accurate project-specific information. The system enables organizations to manage projects, representatives, and knowledge bases while leveraging Artificial Intelligence to provide instant answers and actionable insights.
 
-In the project directory, you can run:
+The platform supports multiple user roles, including **Super Administrators**, **Project Managers**, and **Representatives**, each with dedicated permissions and capabilities.
 
-### `npm start`
+---
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+## Key Features
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+### Authentication & Security
 
-### `npm test`
+* Secure login using **One-Time Password (OTP)** authentication for all users.
+* Role-based access control to ensure appropriate permissions across the platform.
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+---
 
-### `npm run build`
+## Super Administrator Features
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+* Full **CRUD (Create, Read, Update, Delete)** management for:
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+  * Questions
+  * Representatives
+  * Projects
+* View all active projects across the organization.
+* Access organization-wide reports and analytics.
+* Inherit all permissions available to Project Managers.
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+---
 
-### `npm run eject`
+## Project Manager Features
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+### Knowledge Base Management
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+* Upload text files or documents containing project-related information.
+* Automatically trigger the project's dedicated **AI engine** to process and learn from uploaded content.
+* View, edit, and delete project knowledge files.
+* Manually add questions and answers to the knowledge base to improve accuracy, provide clarifications, or fill information gaps.
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
+### Analytics & Reporting
 
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
+* View the total number of questions asked per project.
+* Analyze system usage by representatives.
+* Identify frequently repeated questions.
+* Track questions for which no answer was found.
+* Export reports in **PDF** and **Excel** formats.
 
-## Learn More
+### Continuous Improvement
 
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
+* Collect representative feedback on AI-generated answers ("Helpful" / "Not Helpful").
+* Gain insights into whether the available knowledge is sufficient or requires enhancement.
+* Automatically add frequently repeated questions to the project's internal FAQ repository.
 
-To learn React, check out the [React documentation](https://reactjs.org/).
+---
 
-### Code Splitting
+## Representative Features
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
+### AI-Powered Assistance
 
-### Analyzing the Bundle Size
+* Select the relevant project before submitting inquiries.
+* Ask questions and receive immediate AI-generated responses based on the project's knowledge base.
+* If no suitable answer exists, the system displays the message:
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
+  > "No answer found."
 
-### Making a Progressive Web App
+### FAQ Access
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
+* Easily browse the project's internal FAQ before submitting new questions.
+* Benefit from automatically updated FAQs generated from recurring inquiries.
 
-### Advanced Configuration
+### History & Reports
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
+* Access question and answer history with date filtering capabilities.
+* View reports containing:
 
-### Deployment
+  * Frequently asked questions.
+  * Questions without answers linked to specific projects.
+  * Usage statistics by representative.
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
+### Feedback System
 
-### `npm run build` fails to minify
+* Rate each AI-generated response as **Helpful** or **Not Helpful**.
+* Contribute to continuous improvement of the AI knowledge base.
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+---
+
+## Reporting Capabilities
+
+The platform provides comprehensive reporting features, including:
+
+* Question history reports with date filtering.
+* Frequently repeated questions reports.
+* Unanswered questions reports by project.
+* Representative usage reports.
+* Export functionality to **PDF** and **Excel** formats.
+
+---
+
+## Technology Vision
+
+CallAssist combines **Artificial Intelligence**, **Knowledge Management**, and **Advanced Analytics** to empower support teams with instant access to accurate information, reduce repetitive inquiries, improve response quality, and continuously enhance organizational knowledge.
+
+---
+
+## Benefits
+
+* Faster response times for customer support teams.
+* Centralized project knowledge management.
+* Continuous AI learning through feedback and FAQ generation.
+* Improved productivity and decision-making through actionable analytics.
+* Enhanced customer experience through accurate and consistent answers.
+
+---
+
+**CallAssist** transforms organizational knowledge into an intelligent assistant that helps representatives deliver better support, faster.
